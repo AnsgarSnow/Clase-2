@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body style="margin:0">
+
+    <header>
+        <h1>Clase 2</h1>
+    </header>
+
+    <nav>
+        <a href="">Pagina 1</a>
+        <a href="">Pagina 2</a>
+        <a href="">Pagina 3</a>
+    </nav>
+
+    <main>
+        <section>
+            <div class="clase1" style="background-color: blue; width: 100%; margin: 0;" id="1">
+            
+                <p>
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Officia aut, doloribus ea non voluptatibus deserunt
+                    itaque delectus? Repudiandae, illum eveniet perferendis molestias quidem nihil error nam excepturi vero deleniti
+                    nisi.
+                </p>
+            </div>
+            
+            <div style="background-color: red; width: 100%; height: 100px;">
+                <p>
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Et ipsam qui sit obcaecati itaque. Cum deleniti
+                    corrupti ea harum, nobis ut perspiciatis nemo quisquam at ipsam officiis voluptas repellat consectetur.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <div>
+                <table border="1" style="width: 50%; ">
+                    <caption>Notas</caption>
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Materia</th>
+                            <th>Nota</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="3">Luis</td>
+                            <td>Programción 1</td>
+                            <td>60</td>
+                        </tr>
+                        <tr>
+                            <td>Programción 2</td>
+                            <td>90</td>
+                        </tr>
+                        <tr>
+                            <td>Programción 3</td>
+                            <td>50</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Fin del registro</td>
+                        </tr>
+            
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+        <section>
+            <div>
+                <form action="enviar()" method="post">
+                    <div>
+                        <label for="">Nombre: </label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Inserte su nombre" required>
+                    </div>
+                    <div>
+                        <label for="">Correo: </label>
+                        <input type="email" name="correo" id="correo" placeholder="Ingrese su correo" required>
+                    </div>
+                    <div>
+                        <label for="">NroCliente:</label>
+                        <input type="text" id:"NroCliente" name="NroCliente" value="123" readonly>
+                    </div>
+                    <div>
+                        <label for="">Contraseña: </label>
+                        <input type="password" name="contraseña" id="contraseña" minlength="8" required>
+                    </div>
+                    <div>
+                        <label for="">Fecha de Nacimiento:</label>
+                        <input type="date" name="fecha" id="fecha">
+                    </div>
+                    <div>
+                        <label for="">Genero:</label>
+                        <input type="radio" name="Masculino" id="Masculino"> M
+                        <input type="radio" name="Femenino" id="Femenino"> F
+                    </div>
+                    <div>
+                        <label for="">País</label>
+                        <select name="pais" id="pais">
+                            <option value="BO">Bolivia</option>
+                            <option value="ARG">Argentina</option>
+                            <option value="CHI">Chile</option>
+                        </select>
+                    </div>
+                    <div>
+                        <input type="checkbox" name="aceptar" id="aceptar" required> Acepto los terminos
+                    </div>
+                    <div>
+                        <button type="submit">Enviar</button>
+
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        Derechos de Autor
+    </footer>
+    
+</body>
+</html>
